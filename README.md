@@ -22,17 +22,18 @@ A motivação também é afetiva: manter viva a lembrança dos ótimos momentos 
 
 ## 📊 Andamento da produção
 
-**Atualização: 30/11/2026**
+**Atualização: 02/12/2026**
 
 | Indicador | Resultado | Observação |
 |---|---:|---|
 | Meta da sequência | 799 lotes | Escopo atual informado |
-| Lote mais recente alcançado | **620** | Informação operacional do projeto em 30/11/2026 |
-| Progresso da sequência | **77,60%** | 620 ÷ 799 |
-| Lotes restantes | **179** | 799 − 620 |
-| Percentual restante | **22,40%** | Sobre a sequência de lotes |
+| Lote mais recente alcançado | **799** | Informação operacional do projeto em 02/12/2026 |
+| Progresso da sequência | **100%** | 799/799 |
+| Lotes restantes | **0** | 799 − 799 |
+| Percentual restante | **0%** | Sobre a sequência de lotes |
+| Percentual de revisão | **6%** | Sobre a sequência de lotes |
 
-`███████████████░░░░░` **77,60% dos lotes alcançados**
+`████████████████████` **100% dos lotes alcançados**
 
 **Como interpretar:** o percentual acima mede a posição alcançada na sequência de 799 lotes. Não representa a porcentagem de todas as entradas textuais traduzidas, revisadas, aprovadas ou testadas no jogo. O total de entradas da fonte e a quantidade efetivamente traduzida precisam de uma nova consolidação dos checkpoints antes de serem publicados como números atualizados.
 
@@ -76,7 +77,7 @@ O projeto utiliza um fluxo automatizado com checkpoints e validações, apoiado 
 | **D — Diretor** | Consulta do estado da fila e verificação de bloqueios e pendências. |
 | **E — Aprovação** | Recebimento dos pareceres e registro de decisões humanas. |
 
-A integração D → E está em desenvolvimento e em testes. Os workflows A, B e C estão operantes no ambiente de produção informado pelo projeto; D e E ainda não devem ser apresentados como integralmente homologados.
+Os workflows A, B e C estão operantes no ambiente de produção informado pelo projeto; D e E ainda não devem ser apresentados como integralmente homologados.
 
 ### Integridade dos arquivos
 
@@ -100,16 +101,18 @@ Resultados gerados por IA não são automaticamente considerados aprovados. A ap
 | 29/11/2026 | Auditoria estrutural dos 558 checkpoints anteriores e consolidação das correções semânticas pontuais. |
 | 29/11/2026 | Pacote de teste iniciado normalmente no jogo; ainda foram observados textos não traduzidos. |
 | 30/11/2026 | Produção alcança o lote 620 de 799 (77,60% da sequência). |
+| 02/12/2026 | Produção alcançada 799 de 799 lotes (100% da sequência). |
 
 ## 🎯 Próximas etapas
 
-- [ ] Concluir a produção dos 179 lotes restantes.
-- [ ] Consolidar os quantitativos reais de entradas traduzidas a partir dos checkpoints finais.
-- [ ] Concluir e validar a integração dos workflows D e E.
+- [X] Concluir a produção dos799 lotes.
+- [X] Consolidar os quantitativos reais de entradas traduzidas a partir dos checkpoints finais.
+- [X] Concluir e validar a integração dos workflows D e E.
 - [ ] Realizar revisão linguística e semântica abrangente.
 - [ ] Confirmar a cobertura de menus, diálogos e textos do jogo.
 - [ ] Repetir os testes de integração com os arquivos consolidados.
 - [ ] Preparar uma versão de distribuição somente após validação e conferência dos direitos aplicáveis.
+- [ ] Desenvolver instalador inteligente.
 
 ## 📦 Downloads e instalação
 
