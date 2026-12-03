@@ -34,6 +34,7 @@ A motivação também é afetiva: manter viva a lembrança dos ótimos momentos 
 | Percentual de revisão | **28%** | Sobre a sequência de lotes |
 
 `████████████████████` **Tradução: **100% dos lotes alcançados - finalizado**
+
 `████████████████████` **Revisão: 28% dos lotes alcançados - em curso**
 
 **Como interpretar:** o percentual acima mede a posição alcançada na sequência de 799 lotes. Não representa a porcentagem de todas as entradas textuais traduzidas, revisadas, aprovadas ou testadas no jogo. O total de entradas da fonte e a quantidade efetivamente traduzida precisam de uma nova consolidação dos checkpoints antes de serem publicados como números atualizados.
