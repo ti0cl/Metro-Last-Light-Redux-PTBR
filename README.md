@@ -33,7 +33,7 @@ A motivação também é afetiva: manter viva a lembrança dos ótimos momentos 
 | Percentual restante | **0%** | Sobre a sequência de lotes |
 | Percentual de revisão | **28%** | Sobre a sequência de lotes |
 
-`████████████████████` **Tradução: **100% dos lotes alcançados - finalizado**
+`████████████████████` **Tradução: 100% dos lotes alcançados - finalizado**
 
 `█████░░░░░░░░░░░░░░░` **Revisão: 28% dos lotes alcançados - em curso**
 
