@@ -31,7 +31,7 @@ A motivação também é afetiva: manter viva a lembrança dos ótimos momentos 
 | Progresso da sequência | **100%** | 799/799 |
 | Lotes restantes | **0** | 799 − 799 |
 | Percentual restante | **0%** | Sobre a sequência de lotes |
-| Percentual de revisão | **6%** | Sobre a sequência de lotes |
+| Percentual de revisão | **28%** | Sobre a sequência de lotes |
 
 `████████████████████` **100% dos lotes alcançados**
 
@@ -102,6 +102,7 @@ Resultados gerados por IA não são automaticamente considerados aprovados. A ap
 | 29/11/2026 | Pacote de teste iniciado normalmente no jogo; ainda foram observados textos não traduzidos. |
 | 30/11/2026 | Produção alcança o lote 620 de 799 (77,60% da sequência). |
 | 02/12/2026 | Produção alcançada 799 de 799 lotes (100% da sequência). |
+| 02/12/2026 | Processo de revisão iniciado. |
 
 ## 🎯 Próximas etapas
 
@@ -112,7 +113,7 @@ Resultados gerados por IA não são automaticamente considerados aprovados. A ap
 - [ ] Confirmar a cobertura de menus, diálogos e textos do jogo.
 - [ ] Repetir os testes de integração com os arquivos consolidados.
 - [ ] Preparar uma versão de distribuição somente após validação e conferência dos direitos aplicáveis.
-- [ ] Desenvolver instalador inteligente.
+- [ ] Desenvolver instalador inteligente para instalar a tradução sem substituir igiomas oficiais, adicionando os Português Brasil ao carrossel de idiomas de texto.
 
 ## 📦 Downloads e instalação
 
