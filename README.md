@@ -10,6 +10,8 @@
 
 </div>
 
+![Metro: Last Light Redux traduzido para PT-BR](assets/metro-ultima-luz-em-portugues.png)
+
 ## 📖 Sobre o projeto
 
 Este repositório acompanha o desenvolvimento de uma tradução não oficial de **Metro: Last Light Redux** para **português brasileiro (PT-BR)**.
