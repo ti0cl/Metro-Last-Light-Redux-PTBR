@@ -10,7 +10,7 @@
 
 </div>
 
-![Metro: Last Light Redux traduzido para PT-BR](assets/metro-ultima-luz-em-portugues.png)
+![Metro Last Light em Portugues Brasil](assets/metro-ultima-luz-em-portugues.jpg)
 
 ## 📖 Sobre o projeto
 
