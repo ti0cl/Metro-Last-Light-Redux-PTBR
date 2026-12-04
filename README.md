@@ -32,12 +32,12 @@ A motivação também é afetiva: manter viva a lembrança dos ótimos momentos 
 | Lote mais recente alcançado | **799** | Informação operacional do projeto em 02/12/2026 |
 | Progresso da sequência | **100%** | 799/799 |
 | Lotes restantes | **0** | 799 − 799 |
-| Percentual restante | **0%** | Sobre a sequência de lotes |
-| Percentual de revisão | **28%** | Sobre a sequência de lotes |
+| Percentual restante | **0%** | Sobre a sequência de lotes traudidos |
+| Percentual de revisão | **35%** | Sobre a sequência de lotes revisados |
 
 `████████████████████` **Tradução: 100% dos lotes alcançados - finalizado**
 
-`█████░░░░░░░░░░░░░░░` **Revisão: 28% dos lotes alcançados - em curso**
+`█████░░░░░░░░░░░░░░░` **Revisão: 35% dos lotes alcançados - em curso**
 
 **Como interpretar:** o percentual acima mede a posição alcançada na sequência de 799 lotes. Não representa a porcentagem de todas as entradas textuais traduzidas, revisadas, aprovadas ou testadas no jogo. O total de entradas da fonte e a quantidade efetivamente traduzida precisam de uma nova consolidação dos checkpoints antes de serem publicados como números atualizados.
 
