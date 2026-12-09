@@ -33,11 +33,11 @@ A motivação também é afetiva: manter viva a lembrança dos ótimos momentos 
 | Progresso da sequência | **100%** | 799/799 |
 | Lotes restantes | **0** | 799 − 799 |
 | Percentual restante | **0%** | Sobre a sequência de lotes traudidos |
-| Percentual de revisão | **35%** | Sobre a sequência de lotes revisados |
+| Percentual de revisão | **50%** | Sobre a sequência de lotes revisados |
 
 `████████████████████` **Tradução: 100% dos lotes alcançados - finalizado**
 
-`███████░░░░░░░░░░░░░` **Revisão: 35% dos lotes alcançados - em curso**
+`██████████░░░░░░░░░░` **Revisão: 50% dos lotes alcançados - em curso**
 
 **Como interpretar:** o percentual acima mede a posição alcançada na sequência de 799 lotes. Não representa a porcentagem de todas as entradas textuais traduzidas, revisadas, aprovadas ou testadas no jogo. O total de entradas da fonte e a quantidade efetivamente traduzida precisam de uma nova consolidação dos checkpoints antes de serem publicados como números atualizados.
 
@@ -144,7 +144,9 @@ Este repositório documenta o projeto e não concede autorização para redistri
 ---
 
 <div align="center">
-
+**Projeto:** Metro: last Light Redux
+**Responsável:** TI0CL
+  
 **Acompanhe este repositório para futuras atualizações do projeto.**
 
 </div>
