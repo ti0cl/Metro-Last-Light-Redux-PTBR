@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🇧🇷 Metro: Last Light Redux — Tradução PT-BR
+# 🇧🇷 Metro: Last Light Redux - Tradução PT-BR
 
 **Projeto independente, sem fins lucrativos, de tradução para português brasileiro**
 
@@ -22,21 +22,27 @@ A motivação também é afetiva: manter viva a lembrança dos ótimos momentos 
 
 > **Estado atual:** projeto em desenvolvimento. A produção dos lotes está avançada, mas isso não significa que todos os textos estejam revisados, aprovados ou integrados. Ainda não há uma versão pública final declarada como pronta para instalação.
 
+## 📊 Informação operacional do projeto
+
+**Data de início:** 23/11/2026.
+
+**Data de finalização:** ??/12/2026.
+
+**Última atualização: 11/12/2026**
+
 ## 📊 Andamento da produção
 
-**Atualização: 10/12/2026**
-
 | Indicador | Resultado | Observação |
-|---|---:|---|
+|---|---|---|
 | Meta da sequência | 799 lotes | Escopo atual informado |
-| Lote mais recente alcançado | **799** | Informação operacional do projeto em 02/12/2026 |
+| Lote mais recente alcançado | **799** | em 02/12/2026 |
 | Progresso da sequência | **100%** | 799/799 |
 | Lotes restantes | **0** | 799 − 799 
-| Percentual de revisão | **65%** | Sobre a sequência de lotes revisados |
+| Percentual de revisão | **75%** | Sobre a sequência de lotes revisados |
 
 `████████████████████` **Tradução: 100% dos lotes alcançados - finalizado**
 
-`█████████████░░░░░░░` **Revisão: 65% dos lotes alcançados - em curso**
+`███████████████░░░░░` **Revisão: 75% dos lotes alcançados - em curso**
 
 **Como interpretar:** o percentual acima mede a posição alcançada na sequência de 799 lotes. Não representa a porcentagem de todas as entradas textuais traduzidas, revisadas, aprovadas ou testadas no jogo. O total de entradas da fonte e a quantidade efetivamente traduzida precisam de uma nova consolidação dos checkpoints antes de serem publicados como números atualizados.
 
