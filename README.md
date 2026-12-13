@@ -36,9 +36,9 @@ A motivação também é afetiva: manter viva a lembrança dos ótimos momentos 
 
 `██████████████████░░` **Revisão: 91% — em andamento.**
 
-`██████░░░░░░░░░░░░░░` **Teste in-game: 30% dos níveis concluídos — em andamento.**
+`██████████░░░░░░░░░░░░░░░░░░` **Teste in-game: 33,33% alcançados — história principal até Korbut (10/30).**
 
-O teste in-game considera os **30 níveis da história principal**. **Sparta (Prólogo) é o nível 1**; os nove primeiros níveis, de Sparta a Bolshoi, estão concluídos: **9/30 = 30%**. **Korbut é o nível 10 e está em teste:** a posição atual corresponde a 10/30 (33,33% da sequência), mas Korbut ainda não entra como nível concluído. As nove missões bônus/DLC são conteúdo separado e serão verificadas depois da campanha principal.
+O teste in-game considera os **30 níveis da história principal**. **Sparta (Prólogo) é o nível 1** e **Korbut é o nível 10**. Os nove níveis anteriores, de Sparta a Bolshoi, estão concluídos (**9/30 = 30%**); Korbut é o nível atualmente em teste. Por isso, o progresso alcançado na sequência é **10/30 = 33,33%**, sem contabilizar Korbut como concluído até a confirmação do teste. Após fechar essa etapa em Korbut, o roteiro do projeto seguirá para as nove missões adicionais/DLC. A campanha principal continua depois de Korbut, de Revolution até D6, e esses níveis permanecem listados como pendentes para uma etapa posterior.
 
 ### Capítulos e níveis — campanha principal
 
@@ -75,7 +75,7 @@ O teste in-game considera os **30 níveis da história principal**. **Sparta (Pr
 | 29 | Polis | ⏳ Pendente |
 | 30 | D6 | ⏳ Pendente |
 
-**Atenção à sequência:** Korbut é o 10º nível, não o último da campanha principal. Depois dele, a história continua em Revolution e segue até D6. As missões adicionais/DLC são conteúdo separado e estão listadas abaixo para uma etapa posterior de testes.
+**Atenção à sequência:** Korbut é o nível 10 e encerra a etapa atual do roteiro de teste da história principal, antes da passagem planejada para as missões adicionais. Ele não é o último nível do jogo: a campanha principal continua em Revolution (nível 11) e segue até D6 (nível 30). Os níveis posteriores ficam registrados como pendentes para uma etapa posterior. As missões adicionais/DLC são conteúdo separado e não entram no cálculo dos 30 níveis da história principal.
 
 ### Missões adicionais (DLC)
 
