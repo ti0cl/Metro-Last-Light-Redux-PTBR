@@ -79,21 +79,21 @@ O teste in-game considera os **30 níveis da história principal**. **Sparta (Pr
 
 ### Missões adicionais (DLC)
 
-As nove missões bônus são independentes dos 30 níveis da história principal. Elas serão testadas depois da etapa atual da campanha.
+As nove missões bônus são independentes dos 30 níveis da história principal e estão agrupadas nos pacotes Faction, Chronicles, Tower e Developer. Conforme a rota de testes definida para esta atualização, elas serão verificadas depois de Korbut.
 
-| Nº | Missão adicional | Situação |
-|---:|---|---|
-| 01 | Hail Reich! | ⏳ Pendente |
-| 02 | Kshatriya | ⏳ Pendente |
-| 03 | Saboteur | ⏳ Pendente |
-| 04 | Test Complete | ⏳ Pendente |
-| 05 | Through the Fire | ⏳ Pendente |
-| 06 | Developer | ⏳ Pendente |
-| 07 | Heads Up! | ⏳ Pendente |
-| 08 | No Way Out | ⏳ Pendente |
-| 09 | The Sunset of Hope | ⏳ Pendente |
+| Nº | Missão adicional (DLC) | Pacote | Situação |
+|---:|---|---|---|
+| 01 | Heavy Squad | Faction Pack | ⏳ Pendente |
+| 02 | Kshatriya | Faction Pack | ⏳ Pendente |
+| 03 | Sniper Team | Faction Pack | ⏳ Pendente |
+| 04 | Anna | Chronicles Pack | ⏳ Pendente |
+| 05 | Pavel | Chronicles Pack | ⏳ Pendente |
+| 06 | Khan | Chronicles Pack | ⏳ Pendente |
+| 07 | Tower | Tower Pack | ⏳ Pendente |
+| 08 | Spider Lair | Developer Pack | ⏳ Pendente |
+| 09 | Developer | Developer Pack | ⏳ Pendente |
 
-**Importante:** Korbut é o nível 10, não o final da história principal. Depois dele, a campanha continua em **Revolution (nível 11)** e segue até **D6 (nível 30)**. As missões bônus acima aparecem separadamente na seleção de capítulos e não entram no cálculo dos 30 níveis principais.
+**Importante:** Korbut é o nível 10 da campanha principal. Na rota de testes atual, ele é o marco antes de iniciar a verificação das missões adicionais. O índice completo da história principal continua depois dele, de **Revolution (nível 11)** até **D6 (nível 30)**. As missões bônus aparecem separadamente na seleção de capítulos e não entram no cálculo dos 30 níveis principais.
 
 Referências:
 - [Metro Redux — sequência dos 30 níveis e separação do DLC](https://metroredux.org/metro-last-light-redux/walkthrough/)
