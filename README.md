@@ -38,13 +38,15 @@ A motivação também é afetiva: manter viva a lembrança dos ótimos momentos 
 
 `██████░░░░░░░░░░░░░░` **Teste in-game: 30% dos níveis concluídos — em andamento.**
 
-O teste in-game considera os 30 níveis da campanha principal. Os nove primeiros níveis, do prólogo/Sparta até Bolshoi, estão concluídos. **Korbut é o 10º nível e está em teste:** a campanha já alcançou 33,33% da sequência, mas o nível atual ainda não foi contabilizado como concluído.
+O teste in-game considera os **30 capítulos numerados da campanha principal**. A sequência introdutória (Introdução/Prólogo) foi concluída e é registrada à parte, sem entrar no denominador. Os nove primeiros capítulos numerados, de Sparta a Bolshoi, estão concluídos: **9/30 = 30%**. **Korbut é o capítulo 10 e está em teste:** a posição atual corresponde a 10/30 (33,33% da sequência), mas Korbut ainda não entra como capítulo concluído.
 
 ### Capítulos e níveis — campanha principal
 
+**Sequência introdutória:** Introdução / Prólogo — ✅ **OK** (registrada à parte; não integra os 30 capítulos numerados).
+
 | Nº | Capítulo / nível | Situação |
 |---:|---|---|
-| 01 | Sparta (Prólogo) | ✅ **OK** |
+| 01 | Sparta | ✅ **OK** |
 | 02 | Ashes | ✅ **OK** |
 | 03 | Pavel | ✅ **OK** |
 | 04 | Reich | ✅ **OK** |
@@ -77,23 +79,16 @@ O teste in-game considera os 30 níveis da campanha principal. Os nove primeiros
 
 **Atenção à sequência:** Korbut é o 10º nível, não o último da campanha principal. Depois dele, a história continua em Revolution e segue até D6. As missões adicionais/DLC são conteúdo separado e estão listadas abaixo para uma etapa posterior de testes.
 
-### Missões adicionais (DLC)
+### Próxima etapa — missões adicionais
 
-| Nº | Missão | Situação |
-|---:|---|---|
-| 01 | Hail Reich! | ⏳ Pendente |
-| 02 | Kshatriya | ⏳ Pendente |
-| 03 | Saboteur | ⏳ Pendente |
-| 04 | Test Complete | ⏳ Pendente |
-| 05 | Through the Fire | ⏳ Pendente |
-| 06 | Developer | ⏳ Pendente |
-| 07 | Heads Up! | ⏳ Pendente |
-| 08 | No Way Out | ⏳ Pendente |
-| 09 | The Sunset of Hope | ⏳ Pendente |
+Depois de concluir os testes da campanha principal, serão catalogadas e testadas as missões adicionais disponíveis na edição utilizada. Elas ficarão em uma relação separada para não misturar o percentual dos 30 capítulos da história principal com o conteúdo extra.
 
-A lista da campanha principal e a separação das missões adicionais seguem os índices de níveis e missões bônus consultados para Metro: Last Light Redux:
-- [Metro Redux — lista dos 30 níveis da campanha e das missões DLC](https://metroredux.org/metro-last-light-redux/walkthrough/)
-- [Guia de Conquistas, Armas e Moral Points — lista de níveis e missões bônus (Steam)](https://steamcommunity.com/sharedfiles/filedetails/?id=968706123)
+**Importante:** Korbut é o capítulo 10. A campanha principal continua após ele, começando por **Revolution (capítulo 11)** e seguindo até **D6 (capítulo 30)**. Nesta etapa do projeto, o teste está em Korbut; depois será retomado o percurso definido para as próximas missões.
+
+Referências para a sequência dos capítulos:
+- [Metro Redux — lista dos 30 níveis da campanha](https://metroredux.org/metro-last-light-redux/walkthrough/)
+- [Neoseeker — índice de capítulos da campanha](https://www.neoseeker.com/metro-last-light/walkthrough)
+- [Steam — sequência dos capítulos e numeração dos níveis](https://steamsolo.com/guide/metro-last-light-redux-29/)
 
 ### Primeira captura do menu principal traduzido
 
