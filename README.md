@@ -4,7 +4,7 @@
 
 **Projeto independente, sem fins lucrativos, de tradução para português brasileiro**
 
-![Status](https://img.shields.io/badge/status-em%20testes-yellow)
+![Status](https://img.shields.io/badge/status-testes%20in--game-yellow)
 ![Idioma](https://img.shields.io/badge/idioma-Portugu%C3%AAs%20Brasileiro-green)
 ![Jogo](https://img.shields.io/badge/jogo-Metro%3A%20Last%20Light%20Redux-blue)
 
