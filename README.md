@@ -57,7 +57,7 @@ O teste in-game considera os **30 níveis da história principal**. **Sparta (Pr
 | 11 | Revolution | ⏳ Pendente |
 | 12 | Regina | ⏳ Pendente |
 | 13 | Bandits | ⏳ Pendente |
-| 14 | Dark Water | ⏳ Pendente |
+| 14 | Dark Waters | ⏳ Pendente |
 | 15 | Venice | ⏳ Pendente |
 | 16 | Sundown | ⏳ Pendente |
 | 17 | Nightfall | ⏳ Pendente |
@@ -65,11 +65,11 @@ O teste in-game considera os **30 níveis da história principal**. **Sparta (Pr
 | 19 | Contagion | ⏳ Pendente |
 | 20 | Quarantine | ⏳ Pendente |
 | 21 | Khan | ⏳ Pendente |
-| 22 | The Chase | ⏳ Pendente |
+| 22 | Chase | ⏳ Pendente |
 | 23 | The Crossing | ⏳ Pendente |
 | 24 | The Bridge | ⏳ Pendente |
 | 25 | Depot | ⏳ Pendente |
-| 26 | The Dead City | ⏳ Pendente |
+| 26 | Dead City | ⏳ Pendente |
 | 27 | Red Square | ⏳ Pendente |
 | 28 | The Garden | ⏳ Pendente |
 | 29 | Polis | ⏳ Pendente |
@@ -79,26 +79,26 @@ O teste in-game considera os **30 níveis da história principal**. **Sparta (Pr
 
 ### Missões adicionais (DLC)
 
-As nove missões bônus são independentes dos 30 níveis da história principal e estão agrupadas nos pacotes Faction, Chronicles, Tower e Developer. Conforme a rota de testes definida para esta atualização, elas serão verificadas depois de Korbut.
+As nove missões bônus são independentes dos 30 níveis da história principal e estão agrupadas nos pacotes Faction (Sniper Team, Heavy Squad e Kshatriya), Chronicles (Anna, Pavel e Khan), Tower (The Tower) e Developer (Spider Lair e Developer). Conforme a rota de testes definida para esta atualização, elas serão verificadas depois de Korbut.
 
 | Nº | Missão adicional (DLC) | Pacote | Situação |
 |---:|---|---|---|
-| 01 | Heavy Squad | Faction Pack | ⏳ Pendente |
-| 02 | Kshatriya | Faction Pack | ⏳ Pendente |
-| 03 | Sniper Team | Faction Pack | ⏳ Pendente |
+| 01 | Sniper Team | Faction Pack | ⏳ Pendente |
+| 02 | Heavy Squad | Faction Pack | ⏳ Pendente |
+| 03 | Kshatriya | Faction Pack | ⏳ Pendente |
 | 04 | Anna | Chronicles Pack | ⏳ Pendente |
 | 05 | Pavel | Chronicles Pack | ⏳ Pendente |
 | 06 | Khan | Chronicles Pack | ⏳ Pendente |
-| 07 | Tower | Tower Pack | ⏳ Pendente |
+| 07 | The Tower | Tower Pack | ⏳ Pendente |
 | 08 | Spider Lair | Developer Pack | ⏳ Pendente |
 | 09 | Developer | Developer Pack | ⏳ Pendente |
 
 **Importante:** Korbut é o nível 10 da campanha principal. Na rota de testes atual, ele é o marco antes de iniciar a verificação das missões adicionais. O índice completo da história principal continua depois dele, de **Revolution (nível 11)** até **D6 (nível 30)**. As missões bônus aparecem separadamente na seleção de capítulos e não entram no cálculo dos 30 níveis principais.
 
 Referências:
-- [Metro Redux — sequência dos 30 níveis e separação do DLC](https://metroredux.org/metro-last-light-redux/walkthrough/)
-- [Guia PT-BR da comunidade Steam — níveis 1 a 30 e missões bônus](https://steamcommunity.com/sharedfiles/filedetails/?id=968706123)
-- [TrueAchievements — nove níveis de DLC](https://www.trueachievements.com/game/metro-last-light-redux/walkthrough/12)
+- [Metro Redux — sequência dos 30 níveis da história principal](https://metroredux.org/metro-last-light-redux/walkthrough/)
+- [Metro Redux — quatro pacotes e nove missões adicionais](https://metroredux.org/metro-last-light-redux/dlc/)
+- [SteamSolo — relação de conquistas associadas aos níveis DLC](https://steamsolo.com/guide/metro-last-light-redux-139/)
 
 ### Primeira captura do menu principal traduzido
 
