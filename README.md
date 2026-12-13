@@ -34,9 +34,9 @@ A motivação também é afetiva: manter viva a lembrança dos ótimos momentos 
 
 `████████████████████` **Tradução: 100% — produção finalizada.**
 
-`██████████████████░░` **Revisão: 91% — em andamento.**
+`██████████░` **Revisão: 91% — em andamento.**
 
-`██████████░░░░░░░░░░░░░░░░░░` **Teste in-game: 33,33% alcançados — história principal até Korbut (10/30).**
+`██████████░░░░░░░░░░░░░░░░░░░░` **Teste in-game: 33,33% alcançados — história principal até Korbut (10/30).**
 
 O teste in-game considera os **30 níveis da história principal**. **Sparta (Prólogo) é o nível 1** e **Korbut é o nível 10**. Os nove níveis anteriores, de Sparta a Bolshoi, estão concluídos (**9/30 = 30%**); Korbut é o nível atualmente em teste. Por isso, o progresso alcançado na sequência é **10/30 = 33,33%**, sem contabilizar Korbut como concluído até a confirmação do teste. Após fechar essa etapa em Korbut, o roteiro do projeto seguirá para as nove missões adicionais/DLC. A campanha principal continua depois de Korbut, de Revolution até D6, e esses níveis permanecem listados como pendentes para uma etapa posterior.
 
