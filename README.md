@@ -95,11 +95,6 @@ As nove missões bônus são independentes dos 30 níveis da história principal
 
 **Importante:** Korbut é o nível 10 da campanha principal. Na rota de testes atual, ele é o marco antes de iniciar a verificação das missões adicionais. O índice completo da história principal continua depois dele, de **Revolution (nível 11)** até **D6 (nível 30)**. As missões bônus aparecem separadamente na seleção de capítulos e não entram no cálculo dos 30 níveis principais.
 
-Referências:
-- [Metro Redux — sequência dos 30 níveis da história principal](https://metroredux.org/metro-last-light-redux/walkthrough/)
-- [Metro Redux — quatro pacotes e nove missões adicionais](https://metroredux.org/metro-last-light-redux/dlc/)
-- [SteamSolo — relação de conquistas associadas aos níveis DLC](https://steamsolo.com/guide/metro-last-light-redux-139/)
-
 ### Primeira captura do menu principal traduzido
 
 A captura abaixo registra o menu principal do jogo em execução, com os principais comandos visíveis em português brasileiro.
