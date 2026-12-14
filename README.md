@@ -115,7 +115,7 @@ Mais imagens na seção [Assets](https://github.com/ti0cl/Metro-Last-Light-Redux
 | 30/11/2026 | Produção alcança o lote 620 de 799. |
 | 02/12/2026 | Produção dos 799 lotes concluída (100%). |
 | 02/12/2026 | Processo de revisão iniciado. |
-| 13/12/2026 | Revisão alcança 91%; testes in-game avançam pela campanha principal até Korbut. |
+| 14/12/2026 | Revisão alcança 100%; testes in-game avançam pela campanha principal. |
 
 ## 🎯 Próximas etapas
 
