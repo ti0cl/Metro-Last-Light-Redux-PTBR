@@ -133,6 +133,8 @@ Mais imagens na seção [Assets](https://github.com/ti0cl/Metro-Last-Light-Redux
 
 O arquivo de instalação está publicado na seção [Releases](https://github.com/ti0cl/Metro-Last-Light-Redux-PTBR/releases).
 
+Passo a passo para instalação - imagens em [Instalação](https://github.com/ti0cl/Metro-Last-Light-Redux-PTBR/tree/main/instalacao)
+
 ## 🤝 Ferramentas e transparência
 
 O desenvolvimento utilizou programação em python e modelos de inteligência artificial para apoiar a construção das ferramentas, a tradução e a revisão.
