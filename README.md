@@ -75,7 +75,7 @@ O teste in-game considera os **30 níveis da história principal**. O roteiro do
 | 29 | Polis | ✅ **OK** |
 | 30 | D6 | ✅ **OK** |
 
-**Atenção à sequência:** Korbut é o nível 10 e encerra a etapa atual do roteiro de teste da história principal, antes da passagem planejada para as missões adicionais. Ele não é o último nível do jogo: a campanha principal continua em Revolution (nível 11) e segue até D6 (nível 30). Os níveis posteriores ficam registrados como pendentes para uma etapa posterior. As missões adicionais/DLC são conteúdo separado e não entram no cálculo dos 30 níveis da história principal.
+**Atenção à sequência:** encerra a etapa atual do roteiro de teste da história principal, antes da passagem planejada para as missões adicionais. Os níveis posteriores ficam registrados como pendentes para uma etapa posterior. As missões adicionais/DLC são conteúdo separado e não entram no cálculo dos 30 níveis da história principal.
 
 ### Missões adicionais (DLC)
 
