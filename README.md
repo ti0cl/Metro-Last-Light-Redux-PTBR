@@ -4,7 +4,7 @@
 
 **Projeto independente, sem fins lucrativos, de tradução para português brasileiro**
 
-![Status](https://img.shields.io/badge/status-testes%20in--game-yellow)
+![Status](https://img.shields.io/badge/status-finalizado-red)
 ![Idioma](https://img.shields.io/badge/idioma-Portugu%C3%AAs%20Brasileiro-green)
 ![Jogo](https://img.shields.io/badge/jogo-Metro%3A%20Last%20Light%20Redux-blue)
 
@@ -26,19 +26,19 @@ A motivação também é afetiva: manter viva a lembrança dos ótimos momentos 
 
 **Data de início:** 23/11/2026.
 
-**Data de finalização:** em andamento.
+**Data de finalização:** 14/12/2026.
 
-**Última atualização:** 13/12/2026.
+**Última atualização:** 14/12/2026.
 
 ## 📊 Andamento da produção
 
 `████████████████████` **Tradução: 100% — produção finalizada.**
 
-`██████████░` **Revisão: 91% — em andamento.**
+`████████████████████` **Revisão: 100% — em andamento.**
 
-`██████████░░░░░░░░░░░░░░░░░░░░` **Teste in-game: 33,33% alcançados — história principal até Korbut (10/30).**
+`████████████████████` **Teste in-game: 100% alcançados — história principal.**
 
-O teste in-game considera os **30 níveis da história principal**. **Sparta (Prólogo) é o nível 1** e **Korbut é o nível 10**. Os nove níveis anteriores, de Sparta a Bolshoi, estão concluídos (**9/30 = 30%**); Korbut é o nível atualmente em teste. Por isso, o progresso alcançado na sequência é **10/30 = 33,33%**, sem contabilizar Korbut como concluído até a confirmação do teste. Após fechar essa etapa em Korbut, o roteiro do projeto seguirá para as nove missões adicionais/DLC. A campanha principal continua depois de Korbut, de Revolution até D6, e esses níveis permanecem listados como pendentes para uma etapa posterior.
+O teste in-game considera os **30 níveis da história principal**. O roteiro do projeto segue para as nove missões adicionais/DLC.
 
 ### Capítulos e níveis — campanha principal
 
@@ -53,37 +53,37 @@ O teste in-game considera os **30 níveis da história principal**. **Sparta (Pr
 | 07 | Torchlight | ✅ **OK** |
 | 08 | Echoes | ✅ **OK** |
 | 09 | Bolshoi | ✅ **OK** |
-| 10 | Korbut | 🟡 **EM TESTE** |
-| 11 | Revolution | ⏳ Pendente |
-| 12 | Regina | ⏳ Pendente |
-| 13 | Bandits | ⏳ Pendente |
-| 14 | Dark Waters | ⏳ Pendente |
-| 15 | Venice | ⏳ Pendente |
-| 16 | Sundown | ⏳ Pendente |
-| 17 | Nightfall | ⏳ Pendente |
-| 18 | Undercity | ⏳ Pendente |
-| 19 | Contagion | ⏳ Pendente |
-| 20 | Quarantine | ⏳ Pendente |
-| 21 | Khan | ⏳ Pendente |
-| 22 | Chase | ⏳ Pendente |
-| 23 | The Crossing | ⏳ Pendente |
-| 24 | The Bridge | ⏳ Pendente |
-| 25 | Depot | ⏳ Pendente |
-| 26 | Dead City | ⏳ Pendente |
-| 27 | Red Square | ⏳ Pendente |
-| 28 | The Garden | ⏳ Pendente |
-| 29 | Polis | ⏳ Pendente |
-| 30 | D6 | ⏳ Pendente |
+| 10 | Korbut | ✅ **OK** |
+| 11 | Revolution | ✅ **OK** |
+| 12 | Regina | ✅ **OK** |
+| 13 | Bandits | ✅ **OK** |
+| 14 | Dark Waters | ✅ **OK** |
+| 15 | Venice | ✅ **OK** |
+| 16 | Sundown | ✅ **OK** |
+| 17 | Nightfall | ✅ **OK** |
+| 18 | Undercity | ✅ **OK** |
+| 19 | Contagion | ✅ **OK** |
+| 20 | Quarantine | ✅ **OK** |
+| 21 | Khan | ✅ **OK** |
+| 22 | Chase | ✅ **OK** |
+| 23 | The Crossing | ✅ **OK** |
+| 24 | The Bridge | ✅ **OK** |
+| 25 | Depot | ✅ **OK** |
+| 26 | Dead City | ✅ **OK** |
+| 27 | Red Square | ✅ **OK** |
+| 28 | The Garden | ✅ **OK** |
+| 29 | Polis | ✅ **OK** |
+| 30 | D6 | ✅ **OK** |
 
 **Atenção à sequência:** Korbut é o nível 10 e encerra a etapa atual do roteiro de teste da história principal, antes da passagem planejada para as missões adicionais. Ele não é o último nível do jogo: a campanha principal continua em Revolution (nível 11) e segue até D6 (nível 30). Os níveis posteriores ficam registrados como pendentes para uma etapa posterior. As missões adicionais/DLC são conteúdo separado e não entram no cálculo dos 30 níveis da história principal.
 
 ### Missões adicionais (DLC)
 
-As nove missões bônus são independentes dos 30 níveis da história principal e estão agrupadas nos pacotes Faction (Sniper Team, Heavy Squad e Kshatriya), Chronicles (Anna, Pavel e Khan), Tower (The Tower) e Developer (Spider Lair e Developer). Conforme a rota de testes definida para esta atualização, elas serão verificadas depois de Korbut.
+As nove missões bônus são independentes dos 30 níveis da história principal e estão agrupadas nos pacotes Faction (Sniper Team, Heavy Squad e Kshatriya), Chronicles (Anna, Pavel e Khan), Tower (The Tower) e Developer (Spider Lair e Developer). Conforme a rota de testes definida para esta atualização, elas serão verificadas depois.
 
 | Nº | Missão adicional (DLC) | Pacote | Situação |
 |---:|---|---|---|
-| 01 | Sniper Team | Faction Pack | ⏳ Pendente |
+| 01 | Sniper Team | Faction Pack | 🟡 **EM TESTE** |
 | 02 | Heavy Squad | Faction Pack | ⏳ Pendente |
 | 03 | Kshatriya | Faction Pack | ⏳ Pendente |
 | 04 | Anna | Chronicles Pack | ⏳ Pendente |
@@ -93,7 +93,7 @@ As nove missões bônus são independentes dos 30 níveis da história principal
 | 08 | Spider Lair | Developer Pack | ⏳ Pendente |
 | 09 | Developer | Developer Pack | ⏳ Pendente |
 
-**Importante:** Korbut é o nível 10 da campanha principal. Na rota de testes atual, ele é o marco antes de iniciar a verificação das missões adicionais. O índice completo da história principal continua depois dele, de **Revolution (nível 11)** até **D6 (nível 30)**. As missões bônus aparecem separadamente na seleção de capítulos e não entram no cálculo dos 30 níveis principais.
+> Se você encotrar algo anormal antes que eu marque como "✅ **OK**", por favor, reporte que estarei avaliando para atualizar o instalador. 👍
 
 ### Primeira captura do menu principal traduzido
 
@@ -120,26 +120,26 @@ Mais imagens na seção [Assets](https://github.com/ti0cl/Metro-Last-Light-Redux
 ## 🎯 Próximas etapas
 
 - [X] Concluir a produção da tradução.
-- [ ] Concluir a revisão linguística e semântica.
-- [ ] Continuar os testes in-game da campanha principal, de Korbut até D6.
+- [X] Concluir a revisão linguística e semântica.
+- [X] Continuar os testes in-game da campanha principal, de Korbut até D6.
+- [X] Conferir menus, diálogos e textos durante a progressão.
+- [X] Preparar uma versão de distribuição após a conclusão da revisão e dos testes.
 - [ ] Testar as nove missões adicionais/DLC.
-- [ ] Conferir menus, diálogos e textos durante a progressão.
-- [ ] Preparar uma versão de distribuição após a conclusão da revisão e dos testes.
-- [ ] Finalizar o instalador para adicionar **PT-BRASIL** ao carrossel de idiomas de texto sem substituir os idiomas oficiais.
+- [ ] Para futuro, pretendo construir um instalador para adicionar **PT-BRASIL** ao carrossel de idiomas de texto sem substituir os idiomas oficiais.
 
 ## 📦 Downloads e instalação
 
-**Ainda não há uma versão pública final declarada como pronta para instalação.**
+**A versão pública final foi declarada como pronta para instalação.**
 
-Não utilize arquivos intermediários de desenvolvimento como se fossem uma tradução final. Quando uma versão estiver validada e autorizada para distribuição, as instruções e os arquivos permitidos serão publicados na seção [Releases](https://github.com/ti0cl/Metro-Last-Light-Redux-PTBR/releases).
+O arquivo de instalação está publicado na seção [Releases](https://github.com/ti0cl/Metro-Last-Light-Redux-PTBR/releases).
 
 ## 🤝 Ferramentas e transparência
 
-O desenvolvimento utiliza ferramentas de programação e modelos de inteligência artificial para apoiar a construção das ferramentas, a tradução e a revisão.
+O desenvolvimento utilizou programação em python e modelos de inteligência artificial para apoiar a construção das ferramentas, a tradução e a revisão.
 
-Entre as ferramentas e ambientes utilizados estão ChatGPT (incluindo Work e Codex), OpenCode, Gemini, Claude, Ollama e modelos de tradução e análise como TranslateGemma, além de modelos utilizados nos fluxos de revisão e manutenção.
+Entre as ferramentas e ambientes utilizados estão ChatGPT (incluindo Work e Codex), OpenCode, Gemini, Claude, Ollama com modelos especializados em tradução e análise de localização linguística como TranslateGemma, além de outros modelos utilizados nos fluxos de revisão e manutenção.
 
-A participação de ferramentas e modelos pode variar ao longo do desenvolvimento. A utilização de IA não substitui a validação técnica, a revisão humana ou os testes no jogo.
+A participação de ferramentas e modelos variou ao longo do desenvolvimento. A utilização de IA não substituiu a validação técnica, a revisão humana ou os testes no jogo.
 
 ## ⚖️ Aviso legal
 
@@ -152,7 +152,7 @@ Este repositório documenta o projeto e não concede autorização para redistri
 <div align="center">
 
 **Projeto:** Metro: Last Light Redux  
-**Responsável:** TI0CL
+**Responsável:** Cristiano Lima (TI0CL)
 
 **Acompanhe este repositório para futuras atualizações do projeto.**
 
